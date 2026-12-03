@@ -3,7 +3,11 @@
 ### 🚀 AI/ML Engineer | Python Developer | Generative AI Enthusiast
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,fastapi,postgres,mysql,git,github,docker,vscode,AI&theme=dark" />
+  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/RAG-AI-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-Generative%20AI-purple?style=for-the-badge" />
 </p>
 
 **Artificial Intelligence & Data Science Graduate** • Machine Learning • Generative AI • RAG • Backend Development

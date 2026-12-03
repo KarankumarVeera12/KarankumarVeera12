@@ -18,8 +18,6 @@
 
 ## 👨‍💻 About Me
 
-## 👨‍💻 About Me
-
 I'm an Artificial Intelligence and Data Science graduate passionate about developing intelligent applications and solving real-world problems through Artificial Intelligence, Machine Learning and Generative AI.
 
 My technical interests include building AI-powered applications using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), LangChain and Vector Databases, along with developing scalable backend applications using Python and FastAPI.

@@ -154,7 +154,15 @@ An OCR-based application for extracting text from digitized banking documents.
 
 ---
 
-## 📊 GitHub Statistics
+## 🎓 Education
+
+**B.Tech – Artificial Intelligence & Data Science**
+
+Sri Venkateswaraa College of Technology, Chennai,Tamil Nadu.
+
+---
+
+## 🤝 Let's Connect!
 
 <p align="center">
   <a href="https://www.linkedin.com/in/karankumar7709/">
@@ -169,20 +177,6 @@ An OCR-based application for extracting text from digitized banking documents.
 </p>
 ---
 
-## 🎓 Education
-
-**B.Tech – Artificial Intelligence & Data Science**
-
-Sri Venkateswara College of Technology, Tamil Nadu
-
----
-
-## 🤝 Let's Connect!
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:YOUR_EMAIL\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a>   \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
-
----
-
 ### 💻 Build • Learn • Improve • Repeat 🚀
 
-⭐ Thanks for visiting my profile!
+✨ Thanks for visiting! Let's connect and build something amazing together.

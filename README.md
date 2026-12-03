@@ -178,4 +178,4 @@ Sri Venkateswaraa College of Technology, Chennai,Tamil Nadu.
 
 ### 💻 Build • Learn • Improve • Repeat 🚀
 
-✨ Thanks for visiting! Let's connect and build something amazing together.
+🤖 Somewhere between data, algorithms, and imagination — I'm building what's next!

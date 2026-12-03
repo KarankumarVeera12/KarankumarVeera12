@@ -38,49 +38,21 @@ I enjoy transforming ideas into practical applications, exploring emerging techn
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
+**Programming Languages:** Python, Java, SQL
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" />
-\</p>
+**AI / Machine Learning:** Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, NLP, Computer Vision, OpenCV
 
-**AI / Machine Learning**
+**Generative AI:** LLMs, RAG, LangChain, Hugging Face Transformers, Prompt Engineering, Sentence Transformers, Embeddings
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn)" />
-\</p>
+**Vector Databases:** ChromaDB, FAISS, Qdrant, Pinecone
 
-**Generative AI & RAG**
+**Backend Development:** FastAPI, Flask, REST APIs, SQLAlchemy, Uvicorn, Alembic, JWT Authentication
 
-`LLMs` `RAG` `LangChain` `Hugging Face` `Prompt Engineering` `Embeddings` `Sentence Transformers`
+**Databases:** PostgreSQL, MySQL, SQLite, Oracle SQL
 
-**Vector Databases**
+**Data Analytics & Visualization:** Power BI, Pandas, NumPy, Matplotlib, Seaborn, DAX, Power Query
 
-`ChromaDB` `FAISS` `Qdrant` `Pinecone`
-
-**Backend Development**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,flask](https://skillicons.dev/icons?i=fastapi,flask)" />
-\</p>
-
-`REST APIs` `SQLAlchemy` `JWT Authentication` `Uvicorn` `Alembic`
-
-**Databases**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite](https://skillicons.dev/icons?i=postgres,mysql,sqlite)" />
-\</p>
-
-**Data Analytics & Visualization**
-
-`Power BI` `Pandas` `NumPy` `Matplotlib` `Seaborn` `DAX` `Power Query`
-
-**Tools & Platforms**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm,docker,anaconda](https://skillicons.dev/icons?i=git,github,vscode,pycharm,docker,anaconda)" />
-\</p>
+**Tools & Platforms:** Git, GitHub, VS Code, PyCharm, Jupyter Notebook, Google Colab, Docker, Anaconda
 
 ---
 

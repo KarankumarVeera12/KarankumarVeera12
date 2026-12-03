@@ -2,7 +2,9 @@
 
 ### 🚀 AI/ML Engineer | Python Developer | Generative AI Enthusiast
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,tensorflow,pytorch,opencv,fastapi,flask,postgres,mysql,git,github,docker,vscode](https://skillicons.dev/icons?i=python,java,tensorflow,pytorch,opencv,fastapi,flask,postgres,mysql,git,github,docker,vscode)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=opencv,flask,sqlite,anaconda,linux,githubactions&theme=dark" />
+</p>
 
 **Artificial Intelligence & Data Science Graduate** • Machine Learning • Generative AI • RAG • Backend Development
 

@@ -160,7 +160,6 @@ An OCR-based application for extracting text from digitized banking documents.
 
 Sri Venkateswaraa College of Technology, Chennai,Tamil Nadu.
 
----
 
 ## 🤝 Let's Connect!
 

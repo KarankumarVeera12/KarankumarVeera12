@@ -18,22 +18,23 @@
 
 ## 👨‍💻 About Me
 
-I'm an Artificial Intelligence and Data Science graduate passionate about building intelligent applications using Machine Learning, Deep Learning and Generative AI.
+## 👨‍💻 About Me
 
-Currently working as a **Software Engineer Intern at Techiedoods Solution Pvt. Ltd.**, exploring backend development, API integration and AI-powered application development.
+I'm an Artificial Intelligence and Data Science graduate passionate about developing intelligent applications and solving real-world problems through Artificial Intelligence, Machine Learning and Generative AI.
 
-I enjoy learning new technologies, solving real-world problems and building practical projects.
+My technical interests include building AI-powered applications using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), LangChain and Vector Databases, along with developing scalable backend applications using Python and FastAPI.
 
-🔹 Python Programming & OOP
-🔹 Machine Learning & Deep Learning
-🔹 Large Language Models (LLMs)
-🔹 Retrieval-Augmented Generation (RAG)
-🔹 LangChain & Hugging Face
-🔹 Embeddings & Vector Databases
-🔹 FastAPI & REST API Development
-🔹 PostgreSQL, MySQL & SQLite
-🔹 Power BI & Data Analytics
-🔹 Git, GitHub & Docker
+**Areas of Interest & Technical Expertise**
+
+- 🤖 **AI & Machine Learning:** Machine Learning, Deep Learning, NLP and Computer Vision.
+- 🧠 **Generative AI:** LLMs, RAG, LangChain, Hugging Face and Prompt Engineering.
+- 🔍 **Retrieval Systems:** Embeddings, Semantic Search and Vector Databases.
+- 💻 **Backend Development:** Python, FastAPI, REST APIs and SQLAlchemy.
+- 🗄️ **Databases:** PostgreSQL, MySQL and SQLite.
+- 📊 **Data Analytics:** Power BI, Pandas, NumPy and Data Visualization.
+- ⚙️ **Development Tools:** Git, GitHub, Docker and VS Code.
+
+I enjoy transforming ideas into practical applications, exploring emerging technologies and continuously strengthening my technical and problem-solving skills.
 
 ---
 

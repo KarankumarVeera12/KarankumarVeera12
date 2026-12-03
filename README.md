@@ -1,98 +1,61 @@
-\<h1 align="center">Hi 👋, I'm Karankumar V\</h1>
+\<h1 align="center">Hi there, I'm Karankumar! 👋\</h1>
 
-\<h3 align="center">AI/ML Engineer | Python Developer | Generative AI Enthusiast\</h3>
+\<p align="center">   🟢 Based in Chennai, India | 📍 Passionate about Artificial Intelligence and Generative AI \</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Passionate+about+Artificial+Intelligence;Exploring+Generative+AI+%26+LLMs;Building+RAG+Applications;Learning+and+Building+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Passionate+about+Artificial+Intelligence;Exploring+Generative+AI+%26+LLMs;Building+RAG+Applications;Learning+and+Building+Every+Day)" /> \</p>
+\<p align="center">   AI/ML Engineer | Python Developer | Generative AI Enthusiast | RAG Engineer \</p>
 
----
+\<p> Welcome to my GitHub profile! I'm an Artificial Intelligence and Data Science graduate passionate about building intelligent applications. I enjoy exploring Machine Learning, Large Language Models, Retrieval-Augmented Generation and backend development. \</p>
 
-### 👨‍💻 About Me
+\<hr>
 
-- 🎓 B.Tech graduate in Artificial Intelligence & Data Science.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Generative AI.
-- 🧠 Exploring LLMs, RAG, LangChain and Vector Databases.
-- 💻 Building AI-powered applications using Python and FastAPI.
-- 📊 Interested in Data Analytics and intelligent automation.
-- 🚀 Always learning new technologies and building practical projects.
+\<h2>🛠️ Technologies & Tools\</h2>
 
----
+\<h3>Programming Languages\</h3> \<p> \<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" /> \</p>
 
-### 🛠️ Technologies & Tools
+\<h3>AI / Machine Learning\</h3> \<p> \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn)" /> \</p>
 
-**Programming Languages**
+\<h3>Generative AI & RAG\</h3> \<p> \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" /> \</p> \<p> LLMs | RAG | LangChain | Hugging Face | Embeddings | ChromaDB | Qdrant | FAISS \</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" /> \</p>
+\<h3>Backend & Database\</h3> \<p> \<img src="[https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,sqlite](https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,sqlite)" /> \</p>
 
-**AI / Machine Learning**
+\<h3>Data Analytics & Tools\</h3> \<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm,docker](https://skillicons.dev/icons?i=git,github,vscode,pycharm,docker)" /> \</p> \<p> Power BI | Pandas | NumPy | Matplotlib | Seaborn | DAX | Power Query \</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn)" /> \</p>
+\<hr>
 
-**Generative AI & RAG**
+\<h2>🚀 Featured Projects\</h2>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" /> \</p>
+\<ul> \<li>\<b>Video Object Detection using YOLOS\</b> – Object detection in videos with bounding boxes, confidence scores and Excel reports.\</li> \<li>\<b>RAG-Based Resume & JD Analyzer\</b> – Semantic search and AI-powered resume analysis using LangChain and FAISS.\</li> \<li>\<b>Campus Pulse Dashboard\</b> – Student satisfaction analysis and interactive Power BI dashboard.\</li> \</ul>
 
-`LLMs` `RAG` `LangChain` `Hugging Face` `Embeddings` `ChromaDB` `FAISS` `Qdrant`
+\<hr>
 
-**Backend & Databases**
+\<h2>🤝 Let's Connect!\</h2>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,sqlite](https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,sqlite)" /> \</p>
+\<p> I'm always interested in learning, collaborating and building innovative AI applications. \</p>
 
-**Data Analytics & Visualization**
+\<p> \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="mailto\:YOUR-EMAIL\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" /> \</a> \</p>
 
-`Power BI` `Pandas` `NumPy` `Matplotlib` `Seaborn` `DAX` `Power Query`
+\<hr>
 
-**Development Tools**
+\<h2>🎓 Certifications\</h2>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm,docker](https://skillicons.dev/icons?i=git,github,vscode,pycharm,docker)" /> \</p>
+- Microsoft Fabric Analytics Engineering
+- Microsoft Power BI Data Analyst (PL-300)
+- Machine Learning – DeepLearning.AI
 
----
+\<hr>
 
-### 🚀 Featured Projects
+\<h2>🎯 Fun Fact\</h2>
 
-**1. Video Object Detection using YOLOS**
+I enjoy learning new technologies, playing badminton and building practical AI projects.
 
-- Real-time object detection on video frames.
-- Bounding box visualization with confidence scores.
-- Generated detection reports using Excel.
-- Technologies: Python, YOLOS, Hugging Face, OpenCV.
+\<hr>
 
-**2. RAG-Based Resume & Job Description Analyzer**
+\<h2>📊 GitHub Statistics\</h2>
 
-- Built a Retrieval-Augmented Generation application.
-- Used embeddings and vector search for semantic retrieval.
-- Technologies: Python, LangChain, FAISS, Streamlit.
+\<p>
+\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME\&show_icons=true\&theme=tokyonight)" />
+\</p>
 
-**3. Campus Pulse – Student Satisfaction Dashboard**
-
-- Analyzed student satisfaction data.
-- Created interactive dashboards using Power BI.
-
----
-
-### 📜 Certifications
-
-- Microsoft Fabric Analytics Engineering.
-- Microsoft Power BI Data Analyst (PL-300).
-- Machine Learning – DeepLearning.AI.
-
----
-
-### 🤝 Connect With Me
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/karankumar7709)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:karanveerabathiran12\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
-
-### 📊 GitHub Statistics
-
-\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME\&show_icons=true\&theme=tokyonight)" /> \</p>
-
-\<p>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME\&layout=compact\&theme=tokyonight)" /> \</p>
-
----
-
-### 💡 Fun Fact
-
-I enjoy learning new technologies, solving problems, and turning ideas into practical AI applications.
-
-**"Learning never stops. Building never ends."**
+\<p>
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME\&layout=compact\&theme=tokyonight)" />
+\</p>
